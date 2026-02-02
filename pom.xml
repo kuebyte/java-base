@@ -23,6 +23,7 @@
     <!-- BOM 与 7 个通用基础设施 Starter 子模块列表 -->
     <modules>
         <module>base-bom</module>
+        <module>base-core-starter</module>
     </modules>
 
     <properties>
@@ -133,6 +134,11 @@
             </dependency>
 
             <!-- 全部 7 个通用基础设施 Starter 版本统一托管 -->
+            <dependency>
+                <groupId>io.github.kuebyte</groupId>
+                <artifactId>base-core-starter</artifactId>
+                <version>${project.version}</version>
+            </dependency>
 
             <!-- MyBatis-Plus（Spring Boot 3 适配版 + 3.5.9+ 独立分页插件 jsqlparser） -->
             <dependency>
