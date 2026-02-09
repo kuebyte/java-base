@@ -24,6 +24,7 @@
     <modules>
         <module>base-bom</module>
         <module>base-core-starter</module>
+        <module>base-security-starter</module>
     </modules>
 
     <properties>
@@ -137,6 +138,11 @@
             <dependency>
                 <groupId>io.github.kuebyte</groupId>
                 <artifactId>base-core-starter</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.github.kuebyte</groupId>
+                <artifactId>base-security-starter</artifactId>
                 <version>${project.version}</version>
             </dependency>
 
