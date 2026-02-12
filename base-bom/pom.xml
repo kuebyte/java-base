@@ -96,6 +96,11 @@
                 <artifactId>base-security-starter</artifactId>
                 <version>${project.version}</version>
             </dependency>
+            <dependency>
+                <groupId>io.github.kuebyte</groupId>
+                <artifactId>base-feign-starter</artifactId>
+                <version>${project.version}</version>
+            </dependency>
 
             <!-- MyBatis-Plus（Spring Boot 3 适配版 + 3.5.9+ 独立分页插件 jsqlparser） -->
             <dependency>
