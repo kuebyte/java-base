@@ -26,6 +26,7 @@
         <module>base-core-starter</module>
         <module>base-security-starter</module>
         <module>base-feign-starter</module>
+        <module>base-mybatis-starter</module>
     </modules>
 
     <properties>
@@ -149,6 +150,11 @@
             <dependency>
                 <groupId>io.github.kuebyte</groupId>
                 <artifactId>base-feign-starter</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.github.kuebyte</groupId>
+                <artifactId>base-mybatis-starter</artifactId>
                 <version>${project.version}</version>
             </dependency>
 
