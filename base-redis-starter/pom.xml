@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>io.github.kuebyte</groupId>
+        <artifactId>java-base</artifactId>
+        <version>0.1.0</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>base-redis-starter</artifactId>
+    <packaging>jar</packaging>
+
+    <name>Base Redis Starter</name>
+    <description>纯 Redisson（全局 StringCodec 透明序列化）分布式锁、声明式锁切面、外置 Lua 执行器、限流与 Pipeline 批量封装</description>
+
+    <dependencies>
+        <dependency>
+            <groupId>io.github.kuebyte</groupId>
+            <artifactId>base-core-starter</artifactId>
+        </dependency>
+
+        <!-- 纯 Redisson（模块级与父 POM 双重排除 lettuce-core 与 jedis，确保任何消费方零泄漏） -->
+        <dependency>
+            <groupId>org.redisson</groupId>
+            <artifactId>redisson-spring-boot-starter</artifactId>
+            <exclusions>
+                <exclusion>
+                    <groupId>io.lettuce</groupId>
+                    <artifactId>lettuce-core</artifactId>
+                </exclusion>
+                <exclusion>
+                    <groupId>redis.clients</groupId>
+                    <artifactId>jedis</artifactId>
+                </exclusion>
+            </exclusions>
+        </dependency>
+
+        <!-- 支持声明式 @DistributedLock AOP 切面 -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-aop</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+</project>
