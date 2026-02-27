@@ -28,6 +28,7 @@
         <module>base-feign-starter</module>
         <module>base-mybatis-starter</module>
         <module>base-redis-starter</module>
+        <module>base-id-starter</module>
     </modules>
 
     <properties>
@@ -161,6 +162,11 @@
             <dependency>
                 <groupId>io.github.kuebyte</groupId>
                 <artifactId>base-redis-starter</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.github.kuebyte</groupId>
+                <artifactId>base-id-starter</artifactId>
                 <version>${project.version}</version>
             </dependency>
 
