@@ -19,6 +19,28 @@
 
     <name>Java Base Parent</name>
     <description>独立通用的 Java 21 / Spring Boot 3.5 微服务基础设施公共底座与 Starter 集合</description>
+    <url>https://github.com/kuebyte/java-base</url>
+
+    <licenses>
+        <license>
+            <name>Apache License, Version 2.0</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+        </license>
+    </licenses>
+
+    <developers>
+        <developer>
+            <id>kuebyte</id>
+            <name>kuebyte</name>
+            <url>https://github.com/kuebyte</url>
+        </developer>
+    </developers>
+
+    <scm>
+        <url>https://github.com/kuebyte/java-base</url>
+        <connection>scm:git:https://github.com/kuebyte/java-base.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com:kuebyte/java-base.git</developerConnection>
+    </scm>
 
     <!-- BOM 与 7 个通用基础设施 Starter 子模块列表 -->
     <modules>

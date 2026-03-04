@@ -12,6 +12,28 @@
 
     <name>Java Base BOM</name>
     <description>Java 21 微服务基础设施统一依赖物料清单（BOM），供任意业务仓通过 scope=import 一键对齐生态与 Starter 版本</description>
+    <url>https://github.com/kuebyte/java-base</url>
+
+    <licenses>
+        <license>
+            <name>Apache License, Version 2.0</name>
+            <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+        </license>
+    </licenses>
+
+    <developers>
+        <developer>
+            <id>kuebyte</id>
+            <name>kuebyte</name>
+            <url>https://github.com/kuebyte</url>
+        </developer>
+    </developers>
+
+    <scm>
+        <url>https://github.com/kuebyte/java-base</url>
+        <connection>scm:git:https://github.com/kuebyte/java-base.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com:kuebyte/java-base.git</developerConnection>
+    </scm>
 
     <properties>
         <spring-boot.version>3.5.16</spring-boot.version>
