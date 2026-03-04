@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+
+      - name: Build and run unit tests
+        run: ./mvnw -B clean test
+
+      - name: Verify clean dependency tree (no Lettuce / Jedis / Druid)
+        run: |
+          tree_out=$(./mvnw -B dependency:tree)
+          if echo "$tree_out" | grep -E 'io\.lettuce:lettuce-core|redis\.clients:jedis|com\.alibaba:druid-spring-boot-starter'; then
+            echo "Detected disallowed transitive dependency!"
+            exit 1
+          fi

@@ -1,5 +1,6 @@
 # java-base
 
+[![CI](https://github.com/kuebyte/java-base/actions/workflows/ci.yml/badge.svg)](https://github.com/kuebyte/java-base/actions/workflows/ci.yml)
 [![Java](https://img.shields.io/badge/Java-21%20LTS-blue.svg)](https://adoptium.net/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.16-brightgreen.svg)](https://spring.io/projects/spring-boot)
 [![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-2025.0.3-brightgreen.svg)](https://spring.io/projects/spring-cloud)
