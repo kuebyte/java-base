@@ -29,6 +29,7 @@
         <module>base-mybatis-starter</module>
         <module>base-redis-starter</module>
         <module>base-id-starter</module>
+        <module>base-storage-starter</module>
     </modules>
 
     <properties>
@@ -167,6 +168,11 @@
             <dependency>
                 <groupId>io.github.kuebyte</groupId>
                 <artifactId>base-id-starter</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>io.github.kuebyte</groupId>
+                <artifactId>base-storage-starter</artifactId>
                 <version>${project.version}</version>
             </dependency>
 
